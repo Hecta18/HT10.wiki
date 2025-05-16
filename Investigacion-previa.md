@@ -18,7 +18,7 @@ El algoritmo de Floyd-Warshall tiene una complejidad temporal de O(V^3), donde V
 Supongamos que tenemos un grafo que representa un sistema de transporte público en una ciudad, donde los nodos son estaciones y las aristas son rutas de autobuses con tiempos de viaje. El algoritmo de Floyd-Warshall puede ayudar a determinar el tiempo más corto necesario para viajar entre cualquier par de estaciones.
 
 ## Ejemplo de implementación en Java
-Esta [implementación del algoritmo de Floyd-Warshall](blob/master/FloydWarshall.java) es una forma sencilla de calcular las distancias más cortas entre todos los pares de nodos en un grafo ponderado.
+Esta [implementación del algoritmo de Floyd-Warshall](blob/main/FloydWarshall.java) es una forma sencilla de calcular las distancias más cortas entre todos los pares de nodos en un grafo ponderado.
 
 ### Explicación del Código
 
